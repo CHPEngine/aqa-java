@@ -1,0 +1,8 @@
+# Java
+target/
+.idea/
+*.iml
+*.class
+.vscode/
+build/
+.allure/
